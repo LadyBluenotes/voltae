@@ -1,0 +1,31 @@
+{
+  "name": "voltae",
+  "version": "0.1.0",
+  "description": "Lightweight CLI for indexing and suggesting agent rules/skills",
+  "type": "module",
+  "bin": {
+    "voltae": "dist/bin/voltae.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsx bin/voltae.ts",
+    "voltae": "node dist/bin/voltae.js",
+    "link": "npm link",
+    "reindex": "node dist/bin/voltae.js reindex",
+    "search": "node dist/bin/voltae.js search",
+    "suggest": "node dist/bin/voltae.js suggest"
+  },
+  "dependencies": {
+    "commander": "^12.1.0",
+    "flexsearch": "^0.7.43",
+    "gray-matter": "^4.0.3"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.30",
+    "tsx": "^4.7.1",
+    "typescript": "^5.4.5"
+  }
+}
